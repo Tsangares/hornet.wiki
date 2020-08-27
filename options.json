@@ -1,0 +1,26 @@
+{
+  "menu": {
+    "item": "{{#levelRepeat}}  {{/levelRepeat}}* [{{{title}}}]({{{link}}})\n",
+    "category": "{{#levelRepeat}}  {{/levelRepeat}}* {{#link}}[{{{title}}}]({{{link}}}){{/link}}{{^link}}{{{title}}}{{/link}}\n{{{subitems}}}",
+    "category-1": "{{{subitems}}}\n"
+  },
+  "rules": {
+    "exclude": [],
+    "order": [
+      "Home.md",
+      "FAQ.md",
+      "Configuration.md",
+      "Plugins.md",
+      "Tools.md",
+      "Tutorials:-Build-HORNET.md",
+      "Tutorials:-Hosting-An-Autopeering-Entry-Node.md",
+      "Tutorials:-Private-Tangle.md",
+      "Tutorials:-Linux:-Install-HORNET.md"
+    ]
+  },
+  "separator": ":-",
+  "linkTemplate": "./%s",
+  "menuFile": "_Sidebar.md",
+  "multilang": false,
+  "menuOnly": true
+}
